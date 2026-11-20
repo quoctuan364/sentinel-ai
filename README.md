@@ -1,6 +1,6 @@
 # Sentinel AI — Production-Grade AI Security Review Platform
 
-[![CI](https://github.com/sentinel-ai/sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/sentinel-ai/sentinel/actions/workflows/ci.yml)
+[![CI](https://github.com/quoctuan364/sentinel-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/quoctuan364/sentinel-ai/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![SARIF](https://img.shields.io/badge/SARIF-2.1.0-orange.svg)](https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html)
 
