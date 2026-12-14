@@ -1,18 +1,13 @@
 # Contributing to Sentinel AI
 
-Thank you for your interest in contributing to Sentinel AI!
-
-## Code of Conduct
-We are committed to providing a friendly, safe, and welcoming environment for all contributors.
-
-## Local Development Workflow
+## Local Development
 
 ### Prerequisites
 - Python 3.10+
 - Node.js 18+ (20+ recommended)
-- Docker & Docker Compose (optional for full containerized stack)
+- Docker & Docker Compose (optional)
 
-### 1. Backend Setup
+### 1. Backend
 ```bash
 python -m venv services/api/.venv
 # Windows:
@@ -21,28 +16,19 @@ python -m venv services/api/.venv
 source services/api/.venv/bin/activate
 
 pip install -r services/api/requirements.txt
-pip install email-validator aiosqlite
-```
-
-Run tests:
-```bash
 pytest -v
+cd services/api && uvicorn app.main:app --reload --port 8000
 ```
 
-Start API:
-```bash
-uvicorn app.main:app --reload --port 8000
-```
-
-### 2. Frontend Setup
+### 2. Frontend
 ```bash
 cd apps/web
 npm install
 npm run dev
 ```
 
-### 3. Running Scans Locally
-You can trigger security scans directly from the UI or via REST API against `./fixtures/vulnerable-repo` without needing GitHub credentials or an LLM API key.
+### 3. Local Fixtures
+You can run scans against `./fixtures/vulnerable-repo` and `./fixtures/safe-repo` from the UI or REST API without GitHub credentials or an OpenAI key.
 
-## Security Disclosures
-If you discover a security vulnerability in Sentinel AI itself, please email `security@sentinel.ai` instead of opening a public issue.
+## Security Reports
+Please report security issues privately through GitHub Security Advisories or email `Tuanisme362004@gmail.com` rather than opening a public issue.
